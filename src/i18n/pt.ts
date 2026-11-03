@@ -184,6 +184,18 @@ export const pt: Dict = {
         cta: "Conhecer o Cota Pra Mim →",
         url: "https://cotapramim.safevisionbr.com.br",
       },
+      {
+        name: "ResolvePraMim",
+        tagline: "Atendimento no WhatsApp com IA",
+        features: [
+          "Responde com o que você ensinou, sem inventar",
+          "Chama uma pessoa quando precisa",
+          "Avisos para os contatos que você escolher",
+          "Proposta sob medida para cada operação",
+        ],
+        cta: "Conhecer o ResolvePraMim →",
+        url: "https://resolvepramim.safevisionbr.com.br",
+      },
     ],
   },
 

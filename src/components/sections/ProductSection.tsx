@@ -29,7 +29,7 @@ export default function ProductSection() {
         </motion.div>
 
         <motion.div
-          className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6"
+          className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6"
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.1 }}

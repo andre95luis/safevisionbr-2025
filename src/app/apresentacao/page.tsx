@@ -170,6 +170,12 @@ const products = [
     desc: "Fale o orçamento, a IA monta o PDF em 30 segundos e você envia direto pelo WhatsApp.",
     url: "https://cotapramim.safevisionbr.com.br",
   },
+  {
+    name: "ResolvePraMim",
+    tagline: "Atendimento no WhatsApp com IA",
+    desc: "Um agente no seu WhatsApp que responde com as informações do seu negócio, chama uma pessoa quando precisa e envia avisos. Proposta sob medida.",
+    url: "https://resolvepramim.safevisionbr.com.br",
+  },
 ];
 
 const services = [

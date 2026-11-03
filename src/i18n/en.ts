@@ -184,6 +184,18 @@ export const en: Dict = {
         cta: "Discover Cota Pra Mim →",
         url: "https://cotapramim.safevisionbr.com.br",
       },
+      {
+        name: "ResolvePraMim",
+        tagline: "WhatsApp customer service with AI",
+        features: [
+          "Answers with what you taught it, never makes things up",
+          "Calls a person when needed",
+          "Notices to the contacts you choose",
+          "Custom proposal for each operation",
+        ],
+        cta: "Discover ResolvePraMim →",
+        url: "https://resolvepramim.safevisionbr.com.br",
+      },
     ],
   },
 
