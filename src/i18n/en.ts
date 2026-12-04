@@ -20,7 +20,7 @@ export const en: Dict = {
     headline1: "Full-scope technology.",
     headline2: "For any environment.",
     subheadline:
-      "Security cameras, IT support, WiFi, electrical and IoT automation — custom projects for any environment.",
+      "We design it, we install it, we stand behind it — one team, from the first call to the maintenance that follows.",
     trustPoints: [
       "Custom projects from start to finish",
       "In-house certified team",

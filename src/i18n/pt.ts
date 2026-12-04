@@ -20,7 +20,7 @@ export const pt: Dict = {
     headline1: "Tecnologia completa",
     headline2: "para qualquer ambiente.",
     subheadline:
-      "Câmeras de segurança, TI, WiFi, elétrica e automação IoT — projetos sob medida para qualquer ambiente.",
+      "Projetamos, instalamos e damos suporte — tudo com a mesma equipe, do primeiro contato à manutenção lá na frente.",
     trustPoints: [
       "Projetos sob medida com começo e fim",
       "Equipe própria e certificada",
