@@ -32,6 +32,7 @@ export const pt: Dict = {
     scrollLabel: "Ver serviços",
     painLabel: "Já passou por isso?",
     pains: [
+      "Vai viajar no fim de ano e não sabe se a casa fica segura?",
       "A câmera não gravou justo quando você precisou da imagem?",
       "A rede cai e a operação inteira para?",
       "O Wi-Fi não chega em todos os cantos?",
